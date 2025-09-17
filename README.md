@@ -37,5 +37,6 @@ Built with **Python, Streamlit, Pandas, and Plotly**.
 
 ### 1. Clone this repository
 ```bash
-git clone https://github.com/your-username/AI_Job_Insights_Project.git
+git clone https://github.com/tanyasingh05/AI_Job_Insights_Project.git
 cd AI_Job_Insights_Project
+
